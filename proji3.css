@@ -1,0 +1,85 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+body{
+    background-image: linear-gradient(to right,rgb(214, 214, 233),rgb(243, 110, 14) 60%);
+
+height: 100vh;
+
+
+}
+section{
+    background: url(phone.webp);
+    background-size: cover;
+    width: 100%;
+    height: 95%;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+
+}
+
+
+ul:hover li a{
+    opacity: 0;
+}
+ul{
+    text-align: center;
+}
+ul li{
+list-style: none;
+margin: 14px 0;
+
+}
+ul li a{
+    color: wheat;
+    text-decoration: none;
+    font-size: 20px;
+    letter-spacing: 3px;
+    font-weight: 600;
+    background: rgba(254, 140, 0, 0.739);
+   padding: 5px;
+    border-radius: 20px;
+    display: inline-block;
+    transition: 0.5s;
+    position: relative;
+    z-index: 10;
+
+}
+
+uL li a:hover{
+transform: scale(1.5);
+background: blueviolet;
+cursor:pointer;
+opacity: 1;
+}
+ul li::after{
+   content:attr(data-text);
+   color: rgb(0, 0, 0); 
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  opacity: 0;
+  transform: translate(-50%,-50%);
+ font-size: 80px;
+ font-weight: 900;
+ letter-spacing: 3px;
+pointer-events: none;
+transition: 0.5s;
+
+
+}
+
+ul li:hover:after{
+    opacity: 0.5;
+   
+}
+
+
+
+
+
+
+
+
